@@ -1,0 +1,16 @@
+Test loss:      0.0214
+Top-1 Accuracy: 0.9926
+Macro F1:       0.9926
+
+              precision    recall  f1-score   support
+
+  neutrophil     0.9823    0.9911    0.9867       112
+  eosinophil     1.0000    1.0000    1.0000       112
+  lymphocyte     0.9826    1.0000    0.9912       113
+    monocyte     1.0000    0.9823    0.9911       113
+          ig     0.9911    0.9823    0.9867       113
+erythroblast     1.0000    1.0000    1.0000       112
+
+    accuracy                         0.9926       675
+   macro avg     0.9927    0.9926    0.9926       675
+weighted avg     0.9927    0.9926    0.9926       675
